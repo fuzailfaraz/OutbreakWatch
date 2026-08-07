@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>PakSurveillance AI - Diagnosis</title>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Google Fonts for Typography Hierarchy -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@700&amp;family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-error-container": "#93000a",
+                      "tertiary-fixed": "#e7e2d6",
+                      "on-surface": "#191c1a",
+                      "error-container": "#ffdad6",
+                      "surface-container-high": "#e6e9e4",
+                      "primary-fixed": "#c7ead9",
+                      "secondary-fixed": "#ffe08e",
+                      "on-tertiary-container": "#a09c92",
+                      "secondary-fixed-dim": "#ecc246",
+                      "surface-container-low": "#f1f4f0",
+                      "surface-tint": "#456557",
+                      "on-secondary-fixed": "#241a00",
+                      "on-tertiary-fixed": "#1d1c14",
+                      "primary": "#032419",
+                      "on-primary-fixed-variant": "#2e4d40",
+                      "inverse-primary": "#accebd",
+                      "on-tertiary": "#ffffff",
+                      "tertiary": "#201f18",
+                      "on-secondary": "#ffffff",
+                      "primary-container": "#1b3a2e",
+                      "secondary-container": "#fed255",
+                      "inverse-surface": "#2d312e",
+                      "background": "#f7faf5",
+                      "on-primary": "#ffffff",
+                      "surface": "#f7faf5",
+                      "surface-bright": "#f7faf5",
+                      "surface-dim": "#d8dbd6",
+                      "outline": "#727974",
+                      "surface-container-lowest": "#ffffff",
+                      "on-secondary-container": "#735a00",
+                      "on-secondary-fixed-variant": "#584400",
+                      "error": "#ba1a1a",
+                      "tertiary-container": "#36342c",
+                      "tertiary-fixed-dim": "#cbc6bb",
+                      "on-surface-variant": "#414844",
+                      "on-primary-container": "#83a494",
+                      "outline-variant": "#c1c8c3",
+                      "surface-container": "#ecefea",
+                      "primary-fixed-dim": "#accebd",
+                      "secondary": "#755b00",
+                      "surface-variant": "#e0e3df",
+                      "inverse-on-surface": "#eff2ed",
+                      "surface-container-highest": "#e0e3df",
+                      "on-tertiary-fixed-variant": "#49473e",
+                      "on-error": "#ffffff",
+                      "on-background": "#191c1a",
+                      "on-primary-fixed": "#012116"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "base_unit": "4px",
+                      "stack-lg": "24px",
+                      "gutter-card": "16px",
+                      "margin-mobile": "20px",
+                      "stack-sm": "8px",
+                      "stack-md": "16px"
+              },
+              "fontFamily": {
+                      "headline-lg-mobile": [
+                              "Inter"
+                      ],
+                      "display-urdu": [
+                              "Be Vietnam Pro"
+                      ],
+                      "headline-md": [
+                              "Inter"
+                      ],
+                      "label-caps": [
+                              "Inter"
+                      ],
+                      "body-sm": [
+                              "Inter"
+                      ],
+                      "body-lg": [
+                              "Inter"
+                      ],
+                      "headline-lg": [
+                              "Inter"
+                      ]
+              },
+              "fontSize": {
+                      "headline-lg-mobile": [
+                              "22px",
+                              {
+                                      "lineHeight": "28px",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "display-urdu": [
+                              "32px",
+                              {
+                                      "lineHeight": "1.2",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "headline-md": [
+                              "20px",
+                              {
+                                      "lineHeight": "28px",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "label-caps": [
+                              "12px",
+                              {
+                                      "lineHeight": "16px",
+                                      "letterSpacing": "0.05em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "body-sm": [
+                              "14px",
+                              {
+                                      "lineHeight": "20px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "body-lg": [
+                              "16px",
+                              {
+                                      "lineHeight": "24px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "headline-lg": [
+                              "24px",
+                              {
+                                      "lineHeight": "32px",
+                                      "fontWeight": "700"
+                              }
+                      }
+              }
+          }
+      </script>
+<style>
+          .material-symbols-outlined {
+              font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+          }
+      </style>
+</head>
+<body class="bg-background text-on-background min-h-screen font-body-lg antialiased flex flex-col">
+<!-- TopAppBar (Generated from JSON constraints) -->
+<header class="bg-surface dark:bg-surface-container-highest shadow-sm bg-surface-bright dark:bg-surface-container border-b border-primary-container/10 sticky top-0 z-50 flex justify-between items-center px-margin-mobile h-14 w-full w-full">
+<div class="flex items-center gap-3">
+<img class="w-8 h-8 rounded-full object-cover" data-alt="A professional headshot of a medical officer in uniform, highly detailed, soft studio lighting, representing civic duty and trust, set against a neutral gray background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAvgCwMZWtOvJJP0jyRSw_EmPvVe_ESJE5t7-PZlTXcJ3E_tBzjuGU78aXg4CSEoY8f4ME1uUA27iiwTBo02meUw3D62SLomAEaZFWxlg-xKUbyLVS7cyD5qEyDXJjk1IRQrpx0wfonmwBNEVfacJvh9qK2m1-XA-Rne1tquMYHF5K5tjDfw8bFvy9twq0CH7UCMuwQcF_KbizfqtRa2mWqkDcEbXcooXGhwWFf1ZRYrYTgIkHuLrtn"/>
+<span class="text-headline-md font-headline-md font-bold text-primary-container dark:text-primary-fixed-dim tracking-tight">PakSurveillance AI</span>
+</div>
+<div class="hover:bg-primary-container/5 transition-colors p-2 rounded-full cursor-pointer flex items-center justify-center opacity-80 scale-95 transition-all text-primary-container dark:text-primary-fixed-dim font-bold">
+<span class="material-symbols-outlined">notifications</span>
+</div>
+</header>
+<!-- Main Content Canvas (Navigation Shell Suppressed due to Transactional/Detail intent) -->
+<main class="flex-1 px-margin-mobile py-stack-lg flex flex-col gap-stack-lg max-w-lg w-full mx-auto">
+<!-- Page Header -->
+<div class="flex flex-col gap-1">
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile text-primary">Final Diagnosis</h1>
+<p class="font-body-sm text-body-sm text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">patient_list</span>
+                Patient ID: #PS-882-991
+            </p>
+</div>
+<!-- Diagnosis Overview Card (Level 1 Elevation) -->
+<section class="bg-surface-container-low rounded-xl shadow-[0_2px_12px_rgba(0,0,0,0.05)] border border-primary-container/10 p-gutter-card flex flex-col gap-stack-md relative overflow-hidden">
+<!-- Subtle accent border for medical authority -->
+<div class="absolute left-0 top-0 bottom-0 w-1 bg-primary-container opacity-80"></div>
+<div class="flex justify-between items-start gap-4">
+<h2 class="font-headline-md text-headline-md text-primary-container leading-tight">Suspected Viral Fever</h2>
+<div class="bg-secondary-fixed-dim text-on-secondary-fixed font-label-caps text-label-caps px-3 py-1 rounded-full whitespace-nowrap shadow-sm">
+                    MEDIUM RISK
+                </div>
+</div>
+<div class="h-px bg-outline-variant/40 w-full"></div>
+<div class="flex flex-col gap-stack-sm font-body-sm text-body-sm text-on-surface-variant">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px] text-outline">calendar_today</span>
+<span>Diagnosed: October 26, 2023</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px] text-outline">stethoscope</span>
+<span>Attending: Dr. Ahmad (Sector G-11 Admin)</span>
+</div>
+</div>
+</section>
+<!-- Medical Advice Card (Level 1 Elevation) -->
+<section class="bg-surface-container-low rounded-xl shadow-[0_2px_12px_rgba(0,0,0,0.05)] border border-primary-container/10 p-gutter-card flex flex-col gap-stack-md relative">
+<h3 class="font-headline-md text-headline-md text-primary-container flex items-center gap-2 pb-2">
+<span class="material-symbols-outlined text-secondary-fixed-dim" style="font-variation-settings: 'FILL' 1;">health_and_safety</span>
+                Medical Advice
+            </h3>
+<ul class="flex flex-col gap-stack-md">
+<li class="flex items-start gap-3">
+<div class="bg-primary-container/10 p-1.5 rounded-full mt-0.5">
+<span class="material-symbols-outlined text-primary-container text-[20px]" style="font-variation-settings: 'FILL' 1;">bed</span>
+</div>
+<div class="flex flex-col gap-0.5">
+<span class="font-body-lg text-body-lg text-on-surface font-semibold">Strict Rest</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">Isolate in a well-ventilated room. Minimize physical exertion to allow immune system response.</span>
+</div>
+</li>
+<li class="flex items-start gap-3">
+<div class="bg-primary-container/10 p-1.5 rounded-full mt-0.5">
+<span class="material-symbols-outlined text-primary-container text-[20px]" style="font-variation-settings: 'FILL' 1;">water_drop</span>
+</div>
+<div class="flex flex-col gap-0.5">
+<span class="font-body-lg text-body-lg text-on-surface font-semibold">Aggressive Hydration</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">Maintain constant fluid intake. ORS solution is recommended over plain water.</span>
+</div>
+</li>
+<li class="flex items-start gap-3">
+<div class="bg-primary-container/10 p-1.5 rounded-full mt-0.5">
+<span class="material-symbols-outlined text-primary-container text-[20px]" style="font-variation-settings: 'FILL' 1;">device_thermostat</span>
+</div>
+<div class="flex flex-col gap-0.5">
+<span class="font-body-lg text-body-lg text-on-surface font-semibold">Monitor Temperature</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">Log vitals every 4 hours. If temperature exceeds 102°F consistently, notify sector emergency via the app.</span>
+</div>
+</li>
+</ul>
+</section>
+<!-- Spacer to push footer/buttons down if needed -->
+<div class="flex-1"></div>
+<!-- Muted Disclaimer -->
+<div class="flex flex-col items-center gap-2 mt-stack-md">
+<span class="material-symbols-outlined text-outline text-[24px]">verified_user</span>
+<p class="font-body-sm text-body-sm text-outline text-center px-4 max-w-sm">
+                This diagnosis is verified by your sector's medical authorities. Strict adherence is mandated for community safety.
+            </p>
+</div>
+<!-- Call to Action (Secondary Style for "Back") -->
+<div class="pb-stack-lg pt-stack-sm">
+<button class="w-full border-[1.5px] border-primary-container text-primary-container bg-transparent hover:bg-primary-container/5 rounded-full py-3.5 font-label-caps text-label-caps flex items-center justify-center gap-2 transition-all shadow-sm active:scale-[0.98]">
+<span class="material-symbols-outlined text-[18px]">arrow_back</span>
+                BACK TO DASHBOARD
+            </button>
+</div>
+</main>
+</body></html>

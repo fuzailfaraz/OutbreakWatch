@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Outbreak Watch - Splash Screen</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;family=Be+Vietnam+Pro:wght@700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface": "#f7faf5",
+                    "primary-container": "#1b3a2e",
+                    "tertiary": "#201f18",
+                    "surface-container-highest": "#e0e3df",
+                    "primary-fixed-dim": "#accebd",
+                    "secondary-fixed-dim": "#ecc246",
+                    "surface-bright": "#f7faf5",
+                    "on-error": "#ffffff",
+                    "on-tertiary-fixed-variant": "#49473e",
+                    "surface-container": "#ecefea",
+                    "on-primary-container": "#83a494",
+                    "error": "#ba1a1a",
+                    "on-secondary-fixed": "#241a00",
+                    "on-tertiary": "#ffffff",
+                    "on-secondary-fixed-variant": "#584400",
+                    "surface-variant": "#e0e3df",
+                    "primary": "#032419",
+                    "secondary": "#755b00",
+                    "on-tertiary-container": "#a09c92",
+                    "surface-tint": "#456557",
+                    "surface-container-high": "#e6e9e4",
+                    "inverse-primary": "#accebd",
+                    "outline-variant": "#c1c8c3",
+                    "error-container": "#ffdad6",
+                    "on-secondary-container": "#735a00",
+                    "on-primary-fixed-variant": "#2e4d40",
+                    "secondary-fixed": "#ffe08e",
+                    "on-surface-variant": "#414844",
+                    "surface-container-low": "#f1f4f0",
+                    "outline": "#727974",
+                    "on-background": "#191c1a",
+                    "tertiary-fixed": "#e7e2d6",
+                    "on-surface": "#191c1a",
+                    "inverse-on-surface": "#eff2ed",
+                    "tertiary-container": "#36342c",
+                    "surface-container-lowest": "#ffffff",
+                    "secondary-container": "#fed255",
+                    "primary-fixed": "#c7ead9",
+                    "on-primary": "#ffffff",
+                    "background": "#f7faf5",
+                    "on-primary-fixed": "#012116",
+                    "on-tertiary-fixed": "#1d1c14",
+                    "inverse-surface": "#2d312e",
+                    "surface-dim": "#d8dbd6",
+                    "on-secondary": "#ffffff",
+                    "on-error-container": "#93000a",
+                    "tertiary-fixed-dim": "#cbc6bb"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "stack-sm": "8px",
+                    "stack-lg": "24px",
+                    "stack-md": "16px",
+                    "gutter-card": "16px",
+                    "margin-mobile": "20px",
+                    "base_unit": "4px"
+            },
+            "fontFamily": {
+                    "body-sm": [
+                            "Inter"
+                    ],
+                    "headline-md": [
+                            "Inter"
+                    ],
+                    "display-urdu": [
+                            "Be Vietnam Pro"
+                    ],
+                    "headline-lg-mobile": [
+                            "Inter"
+                    ],
+                    "body-lg": [
+                            "Inter"
+                    ],
+                    "label-caps": [
+                            "Inter"
+                    ],
+                    "headline-lg": [
+                            "Inter"
+                    ]
+            },
+            "fontSize": {
+                    "body-sm": [
+                            "14px",
+                            {
+                                    "lineHeight": "20px",
+                                    "fontWeight": "400"
+                            }
+                    ],
+                    "headline-md": [
+                            "20px",
+                            {
+                                    "lineHeight": "28px",
+                                    "fontWeight": "600"
+                            }
+                    ],
+                    "display-urdu": [
+                            "32px",
+                            {
+                                    "lineHeight": "1.2",
+                                    "letterSpacing": "-0.02em",
+                                    "fontWeight": "700"
+                            }
+                    ],
+                    "headline-lg-mobile": [
+                            "22px",
+                            {
+                                    "lineHeight": "28px",
+                                    "fontWeight": "700"
+                            }
+                    ],
+                    "body-lg": [
+                            "16px",
+                            {
+                                    "lineHeight": "24px",
+                                    "fontWeight": "400"
+                            }
+                    ],
+                    "label-caps": [
+                            "12px",
+                            {
+                                    "lineHeight": "16px",
+                                    "letterSpacing": "0.05em",
+                                    "fontWeight": "600"
+                            }
+                    ],
+                    "headline-lg": [
+                            "24px",
+                            {
+                                    "lineHeight": "32px",
+                                    "fontWeight": "700"
+                            }
+                    ]
+            }
+    },
+        },
+      }
+    </script>
+<style>
+        .paper-texture {
+            background-color: #EDE8DC;
+            background-image: url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100' height='100' filter='url(%23noise)' opacity='0.08'/%3E%3C/svg%3E");
+        }
+        
+        @keyframes fadeUp {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        @keyframes pulseGlow {
+            0% { box-shadow: 0 0 0 0 rgba(201, 162, 39, 0.4); }
+            70% { box-shadow: 0 0 0 15px rgba(201, 162, 39, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(201, 162, 39, 0); }
+        }
+
+        .animate-fade-up {
+            animation: fadeUp 1s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+        
+        .delay-100 { animation-delay: 100ms; opacity: 0; }
+        .delay-200 { animation-delay: 200ms; opacity: 0; }
+        .delay-300 { animation-delay: 300ms; opacity: 0; }
+    </style>
+</head>
+<body class="paper-texture min-h-screen flex flex-col items-center justify-center p-margin-mobile relative overflow-hidden">
+<!-- Decorative background elements -->
+<div class="absolute top-0 left-0 w-full h-full overflow-hidden pointer-events-none opacity-20">
+<div class="absolute -top-[20%] -right-[10%] w-[60%] h-[60%] rounded-full bg-primary-container blur-[100px]"></div>
+<div class="absolute -bottom-[20%] -left-[10%] w-[50%] h-[50%] rounded-full bg-[#C9A227] blur-[120px]"></div>
+</div>
+<!-- Main Content Container -->
+<main class="relative z-10 flex flex-col items-center text-center max-w-sm w-full mx-auto">
+<!-- Logo Mark -->
+<div class="mb-stack-lg relative animate-fade-up">
+<div class="w-32 h-32 rounded-full bg-surface-bright shadow-[0_4px_24px_rgba(27,58,46,0.15)] flex items-center justify-center border border-primary-container/10 relative z-10" style="animation: pulseGlow 3s infinite;">
+<!-- Abstracted Crescent & Star (Simplified with standard SVG for reliability, mimicking the requested style) -->
+<svg class="text-primary-container" fill="none" height="64" viewbox="0 0 24 24" width="64" xmlns="http://www.w3.org/2000/svg">
+<path d="M12 2C6.48 2 2 6.48 2 12C2 17.52 6.48 22 12 22C17.52 22 22 17.52 22 12C22 10.96 21.84 9.96 21.54 9.02C20.65 10.59 18.96 11.66 17 11.66C14.07 11.66 11.7 9.29 11.7 6.36C11.7 4.41 12.77 2.71 14.34 1.83C13.59 1.72 12.8 1.66 12 1.66V2ZM17 13.5L18.25 10.75L21 9.5L18.25 8.25L17 5.5L15.75 8.25L13 9.5L15.75 10.75L17 13.5Z" fill="currentColor"></path>
+</svg>
+</div>
+<!-- Subtle ring around logo -->
+<div class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-40 h-40 rounded-full border border-[#C9A227]/20 -z-10"></div>
+</div>
+<!-- App Name -->
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile text-primary-container mb-stack-sm tracking-tight animate-fade-up delay-100">
+            Outbreak Watch
+        </h1>
+<!-- Tagline -->
+<p class="font-body-sm text-body-sm text-primary-container/70 mb-stack-lg animate-fade-up delay-200 uppercase tracking-widest font-semibold">
+            See the Pattern. Save the Sector.
+        </p>
+<!-- Gold Accent Line -->
+<div class="w-12 h-1 bg-[#C9A227] rounded-full animate-fade-up delay-300 mx-auto"></div>
+</main>
+<!-- Bottom utility/loading indicator -->
+<div class="absolute bottom-12 left-0 w-full flex justify-center animate-fade-up delay-300">
+<div class="flex gap-1.5">
+<div class="w-2 h-2 rounded-full bg-primary-container/30 animate-[ping_1.5s_infinite]"></div>
+<div class="w-2 h-2 rounded-full bg-primary-container/30 animate-[ping_1.5s_0.2s_infinite]"></div>
+<div class="w-2 h-2 rounded-full bg-primary-container/30 animate-[ping_1.5s_0.4s_infinite]"></div>
+</div>
+</div>
+<!-- Script to simulate transitioning away from splash screen (for demo purposes) -->
+<script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // In a real app, this would route to the dashboard or login
+            setTimeout(() => {
+                document.body.style.opacity = '0';
+                document.body.style.transition = 'opacity 0.8s ease-out';
+            }, 3500);
+        });
+    </script>
+</body></html>

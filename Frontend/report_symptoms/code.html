@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport"/>
+<title>Report Symptoms - PakSurveillance AI</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;family=Be+Vietnam+Pro:wght@700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface": "#f7faf5",
+                        "primary-container": "#1b3a2e",
+                        "tertiary": "#201f18",
+                        "surface-container-highest": "#e0e3df",
+                        "primary-fixed-dim": "#accebd",
+                        "secondary-fixed-dim": "#ecc246",
+                        "surface-bright": "#f7faf5",
+                        "on-error": "#ffffff",
+                        "on-tertiary-fixed-variant": "#49473e",
+                        "surface-container": "#ecefea",
+                        "on-primary-container": "#83a494",
+                        "error": "#ba1a1a",
+                        "on-secondary-fixed": "#241a00",
+                        "on-tertiary": "#ffffff",
+                        "on-secondary-fixed-variant": "#584400",
+                        "surface-variant": "#e0e3df",
+                        "primary": "#032419",
+                        "secondary": "#755b00",
+                        "on-tertiary-container": "#a09c92",
+                        "surface-tint": "#456557",
+                        "surface-container-high": "#e6e9e4",
+                        "inverse-primary": "#accebd",
+                        "outline-variant": "#c1c8c3",
+                        "error-container": "#ffdad6",
+                        "on-secondary-container": "#735a00",
+                        "on-primary-fixed-variant": "#2e4d40",
+                        "secondary-fixed": "#ffe08e",
+                        "on-surface-variant": "#414844",
+                        "surface-container-low": "#f1f4f0",
+                        "outline": "#727974",
+                        "on-background": "#191c1a",
+                        "tertiary-fixed": "#e7e2d6",
+                        "on-surface": "#191c1a",
+                        "inverse-on-surface": "#eff2ed",
+                        "tertiary-container": "#36342c",
+                        "surface-container-lowest": "#ffffff",
+                        "secondary-container": "#fed255",
+                        "primary-fixed": "#c7ead9",
+                        "on-primary": "#ffffff",
+                        "background": "#f7faf5",
+                        "on-primary-fixed": "#012116",
+                        "on-tertiary-fixed": "#1d1c14",
+                        "inverse-surface": "#2d312e",
+                        "surface-dim": "#d8dbd6",
+                        "on-secondary": "#ffffff",
+                        "on-error-container": "#93000a",
+                        "tertiary-fixed-dim": "#cbc6bb"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "stack-sm": "8px",
+                        "stack-lg": "24px",
+                        "stack-md": "16px",
+                        "gutter-card": "16px",
+                        "margin-mobile": "20px",
+                        "base_unit": "4px"
+                    },
+                    "fontFamily": {
+                        "body-sm": ["Inter"],
+                        "headline-md": ["Inter"],
+                        "display-urdu": ["Be Vietnam Pro"],
+                        "headline-lg-mobile": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "label-caps": ["Inter"],
+                        "headline-lg": ["Inter"]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { background-color: #EDE8DC; }
+        .symptom-chip {
+            transition: all 0.2s ease;
+        }
+        .symptom-chip.selected {
+            background-color: #1b3a2e;
+            color: #f7f4ec;
+            border-color: #1b3a2e;
+        }
+        .step-indicator {
+            width: 24px;
+            height: 24px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            background-color: #1b3a2e;
+            color: #f7f4ec;
+            font-size: 12px;
+            font-weight: bold;
+            margin-right: 12px;
+            flex-shrink: 0;
+        }
+        .form-section {
+            background-color: #F7F4EC;
+            border-radius: 16px;
+            padding: 20px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+            border: 1px solid rgba(27, 58, 46, 0.1);
+            margin-bottom: 24px;
+        }
+    </style>
+</head>
+<body class="font-body-sm text-body-sm text-on-surface antialiased pb-24">
+<!-- TopAppBar -->
+<header class="bg-surface border-b border-primary-container/10 shadow-sm flex justify-between items-center px-margin-mobile h-14 w-full sticky top-0 z-40">
+<div class="flex items-center gap-3">
+<button aria-label="Go back" class="p-2 -ml-2 text-primary-container rounded-full hover:bg-primary-container/5 transition-colors" onclick="window.history.back()">
+<span class="material-symbols-outlined" data-icon="arrow_back">arrow_back</span>
+</button>
+<h1 class="text-headline-lg-mobile font-headline-lg-mobile font-bold text-primary-container">Report Symptoms</h1>
+</div>
+</header>
+<main class="px-margin-mobile pt-stack-lg max-w-md mx-auto">
+<p class="text-body-lg font-body-lg text-on-surface-variant mb-stack-lg">
+            Please detail your current symptoms. This information is confidential and helps health workers spot patterns early.
+        </p>
+<form id="symptomForm">
+<!-- Step 1: Symptoms -->
+<div class="form-section">
+<div class="flex items-center mb-stack-md">
+<div class="step-indicator">1</div>
+<h2 class="text-headline-md font-headline-md text-primary-container">Symptom Description</h2>
+</div>
+<div class="mb-stack-md">
+<label class="block text-label-caps font-label-caps text-on-surface-variant mb-stack-sm uppercase">Common Symptoms</label>
+<div class="flex flex-wrap gap-2" id="chipContainer">
+<!-- Chips will be toggled via JS -->
+<button class="symptom-chip px-3 py-1.5 rounded-full border border-primary-container/20 text-body-sm font-body-sm text-primary-container bg-transparent" onclick="toggleChip(this)" type="button">Fever</button>
+<button class="symptom-chip px-3 py-1.5 rounded-full border border-primary-container/20 text-body-sm font-body-sm text-primary-container bg-transparent" onclick="toggleChip(this)" type="button">Cough</button>
+<button class="symptom-chip px-3 py-1.5 rounded-full border border-primary-container/20 text-body-sm font-body-sm text-primary-container bg-transparent" onclick="toggleChip(this)" type="button">Diarrhea</button>
+<button class="symptom-chip px-3 py-1.5 rounded-full border border-primary-container/20 text-body-sm font-body-sm text-primary-container bg-transparent" onclick="toggleChip(this)" type="button">Body Ache</button>
+<button class="symptom-chip px-3 py-1.5 rounded-full border border-primary-container/20 text-body-sm font-body-sm text-primary-container bg-transparent" onclick="toggleChip(this)" type="button">Vomiting</button>
+</div>
+</div>
+<div>
+<label class="block text-label-caps font-label-caps text-on-surface-variant mb-stack-sm uppercase" for="symptomDetails">Additional Details</label>
+<textarea class="w-full bg-[#F7F4EC] border border-primary-container/20 rounded-lg p-3 text-body-lg font-body-lg text-on-surface focus:border-primary-container focus:border-2 focus:ring-0 placeholder:text-primary-container/40" id="symptomDetails" placeholder="Please describe how you are feeling..." rows="4"></textarea>
+</div>
+</div>
+<!-- Step 2: Location -->
+<div class="form-section">
+<div class="flex items-center mb-stack-md">
+<div class="step-indicator">2</div>
+<h2 class="text-headline-md font-headline-md text-primary-container">Location</h2>
+</div>
+<p class="text-body-sm font-body-sm text-on-surface-variant mb-stack-md">Select your primary sector in Islamabad.</p>
+<div class="relative">
+<select class="w-full bg-[#F7F4EC] border border-primary-container/20 rounded-lg p-3 text-body-lg font-body-lg text-on-surface focus:border-primary-container focus:border-2 focus:ring-0 appearance-none" id="sectorSelect">
+<option disabled="" selected="" value="">Select Sector...</option>
+<option value="F-8">Sector F-8</option>
+<option value="G-9">Sector G-9</option>
+<option value="G-11">Sector G-11</option>
+<option value="I-8">Sector I-8</option>
+<option value="Soan Gardens">Soan Gardens</option>
+<option value="Other">Other</option>
+</select>
+<div class="pointer-events-none absolute inset-y-0 right-0 flex items-center px-3 text-primary-container">
+<span class="material-symbols-outlined" data-icon="expand_more">expand_more</span>
+</div>
+</div>
+</div>
+<!-- Step 3: Date -->
+<div class="form-section">
+<div class="flex items-center mb-stack-md">
+<div class="step-indicator">3</div>
+<h2 class="text-headline-md font-headline-md text-primary-container">Date of Onset</h2>
+</div>
+<p class="text-body-sm font-body-sm text-on-surface-variant mb-stack-md">When did you first notice these symptoms?</p>
+<input class="w-full bg-[#F7F4EC] border border-primary-container/20 rounded-lg p-3 text-body-lg font-body-lg text-on-surface focus:border-primary-container focus:border-2 focus:ring-0" id="onsetSelect" type="date"/>
+</div>
+<!-- Spacer for fixed bottom button -->
+<div class="h-8"></div>
+</form>
+</main>
+<!-- Sticky Bottom Action -->
+<div class="fixed bottom-0 left-0 w-full bg-[#EDE8DC] border-t border-primary-container/10 p-4 pb-safe shadow-[0_-4px_16px_rgba(0,0,0,0.05)] z-50">
+<div class="max-w-md mx-auto">
+<button class="w-full bg-primary-container text-[#F7F4EC] font-headline-md text-headline-md py-4 rounded-xl flex items-center justify-center gap-2 active:scale-95 transition-transform shadow-md" onclick="submitForm()" type="button">
+<span class="material-symbols-outlined" data-icon="send">send</span>
+                Submit Report
+            </button>
+<p class="text-center text-[10px] text-on-surface-variant mt-2 opacity-80">
+<span class="material-symbols-outlined text-[12px] align-middle mr-1" data-icon="security">security</span>
+                Data is encrypted and used for epidemiological monitoring.
+            </p>
+</div>
+</div>
+<script>
+        // Set today's date as default
+        document.addEventListener('DOMContentLoaded', (event) => {
+            const today = new Date().toISOString().split('T')[0];
+            document.getElementById('onsetSelect').value = today;
+        });
+
+        // Toggle chip selection
+        function toggleChip(button) {
+            button.classList.toggle('selected');
+        }
+
+        // Mock submit action
+        function submitForm() {
+            const btn = document.querySelector('button[onclick="submitForm()"]');
+            const originalText = btn.innerHTML;
+            
+            btn.innerHTML = '<span class="material-symbols-outlined animate-spin" data-icon="progress_activity">progress_activity</span> Submitting...';
+            btn.classList.add('opacity-80');
+            
+            setTimeout(() => {
+                btn.innerHTML = '<span class="material-symbols-outlined" data-icon="check_circle">check_circle</span> Submitted Successfully';
+                btn.classList.replace('bg-primary-container', 'bg-[#4C8C6B]');
+                
+                setTimeout(() => {
+                    window.history.back(); // Or redirect to home
+                }, 1500);
+            }, 1000);
+        }
+    </script>
+</body></html>

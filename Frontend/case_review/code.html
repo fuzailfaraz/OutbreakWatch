@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Patient Case Review - PakSurveillance AI</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;family=Be+Vietnam+Pro:wght@700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-primary-fixed": "#012116",
+                      "tertiary-fixed-dim": "#cbc6bb",
+                      "on-secondary": "#ffffff",
+                      "surface-variant": "#e0e3df",
+                      "surface-container-high": "#e6e9e4",
+                      "inverse-surface": "#2d312e",
+                      "background": "#f7faf5",
+                      "secondary-fixed-dim": "#ecc246",
+                      "surface-dim": "#d8dbd6",
+                      "tertiary-container": "#36342c",
+                      "outline-variant": "#c1c8c3",
+                      "surface-container-lowest": "#ffffff",
+                      "secondary": "#755b00",
+                      "on-tertiary-fixed": "#1d1c14",
+                      "on-secondary-fixed": "#241a00",
+                      "on-tertiary-fixed-variant": "#49473e",
+                      "on-secondary-fixed-variant": "#584400",
+                      "surface-bright": "#f7faf5",
+                      "on-primary-fixed-variant": "#2e4d40",
+                      "secondary-container": "#fed255",
+                      "on-surface-variant": "#414844",
+                      "tertiary": "#201f18",
+                      "on-surface": "#191c1a",
+                      "error-container": "#ffdad6",
+                      "on-background": "#191c1a",
+                      "outline": "#727974",
+                      "on-error": "#ffffff",
+                      "primary-fixed-dim": "#accebd",
+                      "on-primary": "#ffffff",
+                      "secondary-fixed": "#ffe08e",
+                      "on-tertiary": "#ffffff",
+                      "surface-tint": "#456557",
+                      "surface-container-low": "#f1f4f0",
+                      "on-primary-container": "#83a494",
+                      "surface-container": "#ecefea",
+                      "on-tertiary-container": "#a09c92",
+                      "surface": "#f7faf5",
+                      "inverse-on-surface": "#eff2ed",
+                      "primary": "#032419",
+                      "tertiary-fixed": "#e7e2d6",
+                      "primary-container": "#1b3a2e",
+                      "error": "#ba1a1a",
+                      "on-secondary-container": "#735a00",
+                      "primary-fixed": "#c7ead9",
+                      "inverse-primary": "#accebd",
+                      "on-error-container": "#93000a",
+                      "surface-container-highest": "#e0e3df"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "base_unit": "4px",
+                      "stack-sm": "8px",
+                      "stack-lg": "24px",
+                      "margin-mobile": "20px",
+                      "gutter-card": "16px",
+                      "stack-md": "16px"
+              },
+              "fontFamily": {
+                      "body-sm": [
+                              "Inter"
+                      ],
+                      "body-lg": [
+                              "Inter"
+                      ],
+                      "display-urdu": [
+                              "Be Vietnam Pro"
+                      ],
+                      "headline-md": [
+                              "Inter"
+                      ],
+                      "headline-lg": [
+                              "Inter"
+                      ],
+                      "headline-lg-mobile": [
+                              "Inter"
+                      ],
+                      "label-caps": [
+                              "Inter"
+                      ]
+              },
+              "fontSize": {
+                      "body-sm": [
+                              "14px",
+                              {
+                                      "lineHeight": "20px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "body-lg": [
+                              "16px",
+                              {
+                                      "lineHeight": "24px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "display-urdu": [
+                              "32px",
+                              {
+                                      "lineHeight": "1.2",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "headline-md": [
+                              "20px",
+                              {
+                                      "lineHeight": "28px",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "headline-lg": [
+                              "24px",
+                              {
+                                      "lineHeight": "32px",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "headline-lg-mobile": [
+                              "22px",
+                              {
+                                      "lineHeight": "28px",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "label-caps": [
+                              "12px",
+                              {
+                                      "lineHeight": "16px",
+                                      "letterSpacing": "0.05em",
+                                      "fontWeight": "600"
+                              }
+                      ]
+              }
+      },
+          },
+        }
+    </script>
+<style>
+        body { background-color: #EDE8DC; }
+        .card-shadow { box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05); }
+        .ai-shadow { box-shadow: 0 6px 12px rgba(0, 0, 0, 0.08); }
+    </style>
+</head>
+<body class="antialiased text-on-background h-screen flex flex-col font-body-lg">
+<!-- TopAppBar -->
+<header class="bg-surface dark:bg-surface-container-highest shadow-sm docked full-width top-0 z-50">
+<div class="flex justify-between items-center px-margin-mobile h-14 w-full bg-surface-bright dark:bg-surface-container border-b border-primary-container/10">
+<div class="flex items-center gap-stack-sm">
+<button class="material-symbols-outlined text-primary-container dark:text-primary-fixed-dim">arrow_back</button>
+<span class="text-headline-lg-mobile font-headline-lg-mobile font-bold text-primary-container dark:text-primary-fixed-dim">Case #P-4921</span>
+</div>
+<button class="material-symbols-outlined text-primary-container dark:text-primary-fixed-dim hover:bg-primary-container/5 transition-colors p-1 rounded-full">more_vert</button>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-1 overflow-y-auto pb-[80px] px-margin-mobile pt-stack-lg flex flex-col gap-stack-lg max-w-3xl mx-auto w-full">
+<!-- Patient Info Card -->
+<section class="bg-[#F7F4EC] rounded-xl p-gutter-card card-shadow border border-primary-container/10">
+<div class="flex justify-between items-start mb-stack-md">
+<div>
+<h2 class="text-headline-md font-headline-md text-primary-container">Ali Khan</h2>
+<p class="text-body-sm font-body-sm text-on-surface-variant">34 y/o • Sector G-11, Islamabad</p>
+</div>
+<span class="bg-[#D99B33] text-white px-3 py-1 rounded-full font-label-caps text-label-caps">MODERATE RISK</span>
+</div>
+<div class="space-y-stack-sm border-t border-outline-variant/30 pt-stack-sm">
+<div>
+<span class="text-label-caps font-label-caps text-outline block mb-1">REPORTED SYMPTOMS</span>
+<div class="flex flex-wrap gap-2">
+<span class="bg-surface-container-high text-on-surface px-3 py-1 rounded-full text-body-sm font-body-sm border border-outline-variant/50">Fever (38.5°C)</span>
+<span class="bg-surface-container-high text-on-surface px-3 py-1 rounded-full text-body-sm font-body-sm border border-outline-variant/50">Dry Cough</span>
+<span class="bg-surface-container-high text-on-surface px-3 py-1 rounded-full text-body-sm font-body-sm border border-outline-variant/50">Fatigue</span>
+</div>
+</div>
+<p class="text-label-caps font-label-caps text-outline mt-2 block">Reported: Oct 24, 2023 - 09:15 AM</p>
+</div>
+</section>
+<!-- AI Suggested Questions -->
+<section class="bg-[#F7F4EC] rounded-xl p-gutter-card ai-shadow border-l-4 border-[#C9A227] relative overflow-hidden">
+<div class="flex items-center gap-2 mb-stack-md">
+<span class="material-symbols-outlined text-[#C9A227]" style="font-variation-settings: 'FILL' 1;">temp_preferences_custom</span>
+<h3 class="text-body-lg font-bold text-primary-container">AI Follow-up Suggestions</h3>
+</div>
+<div class="space-y-stack-sm">
+<button class="w-full text-left bg-surface rounded-lg p-3 border border-outline-variant/50 hover:border-primary-container focus:outline-none focus:ring-2 focus:ring-primary-container transition-all flex justify-between items-center group">
+<span class="text-body-sm font-body-sm text-on-surface">How long have you been experiencing the fever?</span>
+<span class="material-symbols-outlined text-outline group-hover:text-primary-container transition-colors">send</span>
+</button>
+<button class="w-full text-left bg-surface rounded-lg p-3 border border-outline-variant/50 hover:border-primary-container focus:outline-none focus:ring-2 focus:ring-primary-container transition-all flex justify-between items-center group">
+<span class="text-body-sm font-body-sm text-on-surface">Is the cough producing any mucus?</span>
+<span class="material-symbols-outlined text-outline group-hover:text-primary-container transition-colors">send</span>
+</button>
+</div>
+</section>
+<!-- Chat Thread -->
+<section class="flex-1 flex flex-col gap-stack-md">
+<div class="text-center">
+<span class="text-label-caps font-label-caps text-outline bg-surface-container-high px-3 py-1 rounded-full">Today</span>
+</div>
+<!-- Patient Message -->
+<div class="flex justify-start">
+<div class="bg-surface-container text-on-surface p-3 rounded-2xl rounded-tl-sm max-w-[80%] card-shadow border border-outline-variant/20">
+<p class="text-body-sm font-body-sm">Hello Doctor. I've been feeling quite weak since yesterday evening. The fever spiked around midnight.</p>
+<span class="text-[10px] text-outline block text-right mt-1">09:30 AM</span>
+</div>
+</div>
+<!-- Doctor Message -->
+<div class="flex justify-end">
+<div class="bg-primary-container text-on-primary p-3 rounded-2xl rounded-tr-sm max-w-[80%] shadow-sm">
+<p class="text-body-sm font-body-sm">I see the symptoms you reported. Have you taken any medication for the fever yet?</p>
+<span class="text-[10px] text-primary-fixed-dim block text-right mt-1">09:35 AM</span>
+</div>
+</div>
+<!-- Patient Message -->
+<div class="flex justify-start">
+<div class="bg-surface-container text-on-surface p-3 rounded-2xl rounded-tl-sm max-w-[80%] card-shadow border border-outline-variant/20">
+<p class="text-body-sm font-body-sm">Just some paracetamol this morning. It helped a little bit.</p>
+<span class="text-[10px] text-outline block text-right mt-1">09:38 AM</span>
+</div>
+</div>
+</section>
+</main>
+<!-- Sticky Bottom Action -->
+<footer class="fixed bottom-0 w-full bg-surface-bright border-t border-outline-variant/20 p-4 shadow-[0_-4px_16px_rgba(0,0,0,0.05)] z-40 pb-safe">
+<div class="max-w-3xl mx-auto flex gap-stack-sm">
+<div class="flex-1 relative">
+<input class="w-full bg-[#F7F4EC] border border-outline-variant/50 rounded-full py-3 pl-4 pr-12 text-body-sm focus:outline-none focus:border-primary-container focus:ring-1 focus:ring-primary-container text-on-surface" placeholder="Type a message..." type="text"/>
+<button class="absolute right-2 top-1/2 -translate-y-1/2 p-2 text-primary-container">
+<span class="material-symbols-outlined">send</span>
+</button>
+</div>
+<button class="bg-[#1B3A2E] text-[#F7F4EC] px-6 py-3 rounded-full font-headline-md text-body-lg font-semibold flex items-center gap-2 hover:bg-[#152e24] transition-colors whitespace-nowrap shadow-md">
+<span class="material-symbols-outlined text-[20px]">assignment_add</span>
+                Mark Diagnosis
+            </button>
+</div>
+</footer>
+</body></html>

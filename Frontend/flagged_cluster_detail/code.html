@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Flagged Cluster Detail - PakSurveillance AI</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;family=Be+Vietnam+Pro:wght@700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-primary-fixed": "#012116",
+                        "tertiary-fixed-dim": "#cbc6bb",
+                        "on-secondary": "#ffffff",
+                        "surface-variant": "#e0e3df",
+                        "surface-container-high": "#e6e9e4",
+                        "inverse-surface": "#2d312e",
+                        "background": "#f7faf5",
+                        "secondary-fixed-dim": "#ecc246",
+                        "surface-dim": "#d8dbd6",
+                        "tertiary-container": "#36342c",
+                        "outline-variant": "#c1c8c3",
+                        "surface-container-lowest": "#ffffff",
+                        "secondary": "#755b00",
+                        "on-tertiary-fixed": "#1d1c14",
+                        "on-secondary-fixed": "#241a00",
+                        "on-tertiary-fixed-variant": "#49473e",
+                        "on-secondary-fixed-variant": "#584400",
+                        "surface-bright": "#f7faf5",
+                        "on-primary-fixed-variant": "#2e4d40",
+                        "secondary-container": "#fed255",
+                        "on-surface-variant": "#414844",
+                        "tertiary": "#201f18",
+                        "on-surface": "#191c1a",
+                        "error-container": "#ffdad6",
+                        "on-background": "#191c1a",
+                        "outline": "#727974",
+                        "on-error": "#ffffff",
+                        "primary-fixed-dim": "#accebd",
+                        "on-primary": "#ffffff",
+                        "secondary-fixed": "#ffe08e",
+                        "on-tertiary": "#ffffff",
+                        "surface-tint": "#456557",
+                        "surface-container-low": "#f1f4f0",
+                        "on-primary-container": "#83a494",
+                        "surface-container": "#ecefea",
+                        "on-tertiary-container": "#a09c92",
+                        "surface": "#f7faf5",
+                        "inverse-on-surface": "#eff2ed",
+                        "primary": "#032419",
+                        "tertiary-fixed": "#e7e2d6",
+                        "primary-container": "#1b3a2e",
+                        "error": "#ba1a1a",
+                        "on-secondary-container": "#735a00",
+                        "primary-fixed": "#c7ead9",
+                        "inverse-primary": "#accebd",
+                        "on-error-container": "#93000a",
+                        "surface-container-highest": "#e0e3df"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "base_unit": "4px",
+                        "stack-sm": "8px",
+                        "stack-lg": "24px",
+                        "margin-mobile": "20px",
+                        "gutter-card": "16px",
+                        "stack-md": "16px"
+                    },
+                    "fontFamily": {
+                        "body-sm": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "display-urdu": ["Be Vietnam Pro"],
+                        "headline-md": ["Inter"],
+                        "headline-lg": ["Inter"],
+                        "headline-lg-mobile": ["Inter"],
+                        "label-caps": ["Inter"]
+                    },
+                    "fontSize": {
+                        "body-sm": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+                        "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "display-urdu": ["32px", { "lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "headline-md": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+                        "headline-lg": ["24px", { "lineHeight": "32px", "fontWeight": "700" }],
+                        "headline-lg-mobile": ["22px", { "lineHeight": "28px", "fontWeight": "700" }],
+                        "label-caps": ["12px", { "lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600" }]
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-background text-on-background font-body-lg min-h-screen pb-24 md:pb-0 pt-14">
+<!-- TopAppBar -->
+<header class="bg-surface dark:bg-surface-container-highest shadow-sm bg-surface-bright dark:bg-surface-container border-b border-primary-container/10 flex justify-between items-center px-margin-mobile h-14 w-full fixed top-0 z-50">
+<div class="flex items-center gap-4">
+<img class="w-8 h-8 rounded-full object-cover" data-alt="A small, professional profile photo of a medical officer in a clean, official setting. Soft lighting, high quality, suitable for a mobile app header. Minimalist background in light cream or off-white. The aesthetic is trustworthy and civic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCkT3UoSp__WNYiBFmIiirf7XElNIBhdhVT-DHeun06eZUOmIdev5oPHt5mLi6-edLZh7lMilyGGRxYdhnN3nwE_eLhVqrNUzYrUiSzfH5ipR-0_a2zK3oLktN0WbkjYAP43DCAJjInjzYIzC6Fq8FygfkGmLNnT5LwY1SiQ8RvTiGtDYfBGzY19FyLraqv0MQocvX_4XGDzWgIeueaK7BB6oqcdGYkmlR6D8APYArLww010ZcPhEjF"/>
+<h1 class="text-headline-md font-headline-md font-bold text-primary-container dark:text-primary-fixed-dim">PakSurveillance AI</h1>
+</div>
+<button class="text-on-surface-variant dark:text-outline hover:bg-primary-container/5 transition-colors p-2 rounded-full active:opacity-80 active:scale-95 transition-all">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+</button>
+</header>
+<main class="max-w-3xl mx-auto px-margin-mobile py-stack-lg md:py-8 space-y-stack-lg">
+<!-- Header & Badge -->
+<div class="space-y-stack-sm">
+<div class="flex justify-between items-start">
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-primary">Soan Gardens Sector</h2>
+<div class="bg-[#A0392E] text-white px-3 py-1 rounded-full font-label-caps text-label-caps flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">warning</span>
+                    High Risk
+                </div>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Cluster ID: #PK-ISB-4492</p>
+</div>
+<!-- Reasoning Card -->
+<div class="bg-surface-container-lowest rounded-xl p-gutter-card shadow-[0_2px_12px_rgba(0,0,0,0.05)] border-l-4 border-[#C9A227] border border-primary-container/10">
+<div class="flex items-start gap-4">
+<div class="p-2 bg-secondary-container/20 rounded-full text-secondary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">insights</span>
+</div>
+<div>
+<h3 class="font-headline-md text-headline-md text-primary-container mb-2">AI Pattern Insight</h3>
+<p class="font-body-lg text-body-lg text-on-surface">4 diarrhea cases reported in Soan Gardens within 48 hours — pattern suggests possible water contamination linked to Sector Tube Well #3.</p>
+</div>
+</div>
+</div>
+<!-- Linked Cases -->
+<div class="space-y-stack-md">
+<h3 class="font-headline-md text-headline-md text-primary">Linked Case Reports</h3>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+<!-- Case 1 -->
+<div class="bg-surface-container-lowest rounded-xl p-gutter-card shadow-[0_2px_12px_rgba(0,0,0,0.05)] border border-primary-container/10">
+<div class="flex justify-between items-start mb-2">
+<span class="font-label-caps text-label-caps text-on-surface-variant">Case #1024</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">2 hrs ago</span>
+</div>
+<p class="font-body-lg text-body-lg font-semibold text-primary">Severe Dehydration</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Street 14, Phase 2, Soan Gardens</p>
+</div>
+<!-- Case 2 -->
+<div class="bg-surface-container-lowest rounded-xl p-gutter-card shadow-[0_2px_12px_rgba(0,0,0,0.05)] border border-primary-container/10">
+<div class="flex justify-between items-start mb-2">
+<span class="font-label-caps text-label-caps text-on-surface-variant">Case #1021</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">14 hrs ago</span>
+</div>
+<p class="font-body-lg text-body-lg font-semibold text-primary">Acute Gastroenteritis</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Street 16, Phase 2, Soan Gardens</p>
+</div>
+<!-- Case 3 -->
+<div class="bg-surface-container-lowest rounded-xl p-gutter-card shadow-[0_2px_12px_rgba(0,0,0,0.05)] border border-primary-container/10">
+<div class="flex justify-between items-start mb-2">
+<span class="font-label-caps text-label-caps text-on-surface-variant">Case #1015</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">28 hrs ago</span>
+</div>
+<p class="font-body-lg text-body-lg font-semibold text-primary">Diarrhea &amp; Fever</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Street 12, Phase 1, Soan Gardens</p>
+</div>
+<!-- Case 4 -->
+<div class="bg-surface-container-lowest rounded-xl p-gutter-card shadow-[0_2px_12px_rgba(0,0,0,0.05)] border border-primary-container/10">
+<div class="flex justify-between items-start mb-2">
+<span class="font-label-caps text-label-caps text-on-surface-variant">Case #0998</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">41 hrs ago</span>
+</div>
+<p class="font-body-lg text-body-lg font-semibold text-primary">Diarrhea</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Main Boulevard, Soan Gardens</p>
+</div>
+</div>
+</div>
+</main>
+<!-- Action Area -->
+<div class="fixed bottom-0 left-0 w-full bg-surface/90 backdrop-blur-md p-4 border-t border-primary-container/10 md:static md:bg-transparent md:border-none md:p-0 md:mt-8 md:max-w-3xl md:mx-auto md:px-margin-mobile">
+<button class="w-full bg-primary-container text-[#F7F4EC] font-headline-md text-headline-md py-4 rounded-xl shadow-[0_4px_14px_rgba(27,58,46,0.2)] active:scale-[0.98] transition-transform flex justify-center items-center gap-2">
+<span class="material-symbols-outlined">send</span>
+            Escalate to District Health Office
+        </button>
+</div>
+</body></html>

@@ -1,0 +1,335 @@
+{
+  "users": [
+    {
+      "id": "l2GlS6t6EFvxTZPQ_FBM4",
+      "name": "Dr. Ayesha Khan",
+      "email": "doctor@demo.pk",
+      "role": "doctor",
+      "token": "kPOdhF3h3ahlX7VNuIlMau6vj6Z_YW-K",
+      "created_at": "2026-07-30T04:35:24.043Z"
+    },
+    {
+      "id": "YC-scZD0Yfxu9iMC9Lesa",
+      "name": "Rukhsana Bibi",
+      "email": "rukhsana@demo.pk",
+      "role": "patient",
+      "token": "nVDHDzo3mcXkjN9D1NbgKvyodAb3LEui",
+      "created_at": "2026-07-30T04:35:24.043Z"
+    },
+    {
+      "id": "oRJPGEVUyw_iK59uDrDCm",
+      "name": "Imran Ali",
+      "email": "imran@demo.pk",
+      "role": "patient",
+      "token": "eiNgGTEP1iK140VtJqmkBISxbHnIjhmS",
+      "created_at": "2026-07-30T04:35:24.043Z"
+    },
+    {
+      "id": "TOzUec2WXIliYB2J-op6H",
+      "name": "Sana Malik",
+      "email": "sana@demo.pk",
+      "role": "patient",
+      "token": "1_SS8gs_zxykWfuNUxZld6wnKBxnYyPu",
+      "created_at": "2026-07-30T04:35:24.043Z"
+    },
+    {
+      "id": "Ki6yw5NnJ5gRqaLpmQUoS",
+      "name": "Bilal Ahmed",
+      "email": "bilal@demo.pk",
+      "role": "patient",
+      "token": "GPzRqWNxLWoXGtRpgY5QIYB5XyC5gMuQ",
+      "created_at": "2026-07-30T04:35:24.043Z"
+    }
+  ],
+  "reports": [
+    {
+      "description_en": "Watery stools since yesterday",
+      "language": "en",
+      "id": "YNuZ0n8YrTDrI6gFWY4S3",
+      "patient_id": "YC-scZD0Yfxu9iMC9Lesa",
+      "patient_name": "Rukhsana Bibi",
+      "sector": "Soan Gardens",
+      "symptoms": [
+        "Diarrhea",
+        "Vomiting"
+      ],
+      "description": "Watery stools since yesterday",
+      "reported_date": "2026-08-07T07:35:24.043Z",
+      "status": "new",
+      "disease": null,
+      "advice": null,
+      "ai_questions": null,
+      "ai_answers": null,
+      "created_at": "2026-08-07T07:35:24.043Z",
+      "updated_at": "2026-08-07T07:35:24.043Z"
+    },
+    {
+      "description_en": "Stomach cramps and loose motions",
+      "language": "en",
+      "id": "11rUi9d1VR7dYlqWhNXvk",
+      "patient_id": "oRJPGEVUyw_iK59uDrDCm",
+      "patient_name": "Imran Ali",
+      "sector": "Soan Gardens",
+      "symptoms": [
+        "Diarrhea"
+      ],
+      "description": "Stomach cramps and loose motions",
+      "reported_date": "2026-08-07T00:35:24.043Z",
+      "status": "new",
+      "disease": null,
+      "advice": null,
+      "ai_questions": null,
+      "ai_answers": null,
+      "created_at": "2026-08-07T00:35:24.043Z",
+      "updated_at": "2026-08-07T00:35:24.043Z"
+    },
+    {
+      "description_en": "Fever with diarrhea, whole family sick",
+      "language": "en",
+      "id": "EVCe1J4VGfOkWzVj5dSFy",
+      "patient_id": "TOzUec2WXIliYB2J-op6H",
+      "patient_name": "Sana Malik",
+      "sector": "Soan Gardens",
+      "symptoms": [
+        "Diarrhea",
+        "Fever"
+      ],
+      "description": "Fever with diarrhea, whole family sick",
+      "reported_date": "2026-08-06T16:35:24.043Z",
+      "status": "new",
+      "disease": null,
+      "advice": null,
+      "ai_questions": null,
+      "ai_answers": null,
+      "created_at": "2026-08-06T16:35:24.043Z",
+      "updated_at": "2026-08-06T16:35:24.043Z"
+    },
+    {
+      "description_en": "Bad stomach after drinking tap water",
+      "language": "en",
+      "id": "1QnqIeRVv5oCIlXtjs0Bn",
+      "patient_id": "Ki6yw5NnJ5gRqaLpmQUoS",
+      "patient_name": "Bilal Ahmed",
+      "sector": "Soan Gardens",
+      "symptoms": [
+        "Diarrhea",
+        "Abdominal pain"
+      ],
+      "description": "Bad stomach after drinking tap water",
+      "reported_date": "2026-08-06T06:35:24.043Z",
+      "status": "new",
+      "disease": null,
+      "advice": null,
+      "ai_questions": null,
+      "ai_answers": null,
+      "created_at": "2026-08-06T06:35:24.043Z",
+      "updated_at": "2026-08-06T06:35:24.043Z"
+    },
+    {
+      "description_en": "Upset stomach and vomiting for two days after drinking tap water",
+      "language": "ur",
+      "id": "xbJePUPZmlKezyQA2yq-v",
+      "patient_id": "YC-scZD0Yfxu9iMC9Lesa",
+      "patient_name": "Rukhsana Bibi",
+      "sector": "Soan Gardens",
+      "symptoms": [
+        "Diarrhea",
+        "Vomiting"
+      ],
+      "description": "دو دن سے پیٹ خراب اور الٹیاں، نلکے کا پانی پینے کے بعد",
+      "reported_date": "2026-08-05T16:35:24.043Z",
+      "status": "new",
+      "disease": null,
+      "advice": null,
+      "ai_questions": null,
+      "ai_answers": null,
+      "created_at": "2026-08-05T16:35:24.043Z",
+      "updated_at": "2026-08-05T16:35:24.043Z"
+    },
+    {
+      "description_en": "Nausea and vomiting",
+      "language": "en",
+      "id": "gyTBBJFqmdqSZgT6U2bni",
+      "patient_id": "oRJPGEVUyw_iK59uDrDCm",
+      "patient_name": "Imran Ali",
+      "sector": "Soan Gardens",
+      "symptoms": [
+        "Vomiting"
+      ],
+      "description": "Nausea and vomiting",
+      "reported_date": "2026-08-05T20:35:24.043Z",
+      "status": "new",
+      "disease": null,
+      "advice": null,
+      "ai_questions": null,
+      "ai_answers": null,
+      "created_at": "2026-08-05T20:35:24.043Z",
+      "updated_at": "2026-08-05T20:35:24.043Z"
+    },
+    {
+      "description_en": "High fever for two days",
+      "language": "en",
+      "id": "b5lVzwZmFpFd-DNDD1edw",
+      "patient_id": "TOzUec2WXIliYB2J-op6H",
+      "patient_name": "Sana Malik",
+      "sector": "Bahria Town",
+      "symptoms": [
+        "Fever",
+        "Body aches"
+      ],
+      "description": "High fever for two days",
+      "reported_date": "2026-08-07T04:35:24.043Z",
+      "status": "new",
+      "disease": null,
+      "advice": null,
+      "ai_questions": null,
+      "ai_answers": null,
+      "created_at": "2026-08-07T04:35:24.043Z",
+      "updated_at": "2026-08-07T04:35:24.043Z"
+    },
+    {
+      "description_en": "Fever and bad headache",
+      "language": "en",
+      "id": "W2BHKnbCvUktBU_CkmnRm",
+      "patient_id": "Ki6yw5NnJ5gRqaLpmQUoS",
+      "patient_name": "Bilal Ahmed",
+      "sector": "Bahria Town",
+      "symptoms": [
+        "Fever",
+        "Headache"
+      ],
+      "description": "Fever and bad headache",
+      "reported_date": "2026-08-06T10:35:24.043Z",
+      "status": "new",
+      "disease": null,
+      "advice": null,
+      "ai_questions": null,
+      "ai_answers": null,
+      "created_at": "2026-08-06T10:35:24.043Z",
+      "updated_at": "2026-08-06T10:35:24.043Z"
+    },
+    {
+      "description_en": "Dry cough",
+      "language": "en",
+      "id": "XnINQ4KHlw0JxAULAwf74",
+      "patient_id": "YC-scZD0Yfxu9iMC9Lesa",
+      "patient_name": "Rukhsana Bibi",
+      "sector": "G-11",
+      "symptoms": [
+        "Cough"
+      ],
+      "description": "Dry cough",
+      "reported_date": "2026-08-06T21:35:24.043Z",
+      "status": "new",
+      "disease": null,
+      "advice": null,
+      "ai_questions": null,
+      "ai_answers": null,
+      "created_at": "2026-08-06T21:35:24.043Z",
+      "updated_at": "2026-08-06T21:35:24.043Z"
+    },
+    {
+      "description_en": "Itchy rash on arms",
+      "language": "en",
+      "id": "6my_2Xlf7ezU-vk-2KXny",
+      "patient_id": "oRJPGEVUyw_iK59uDrDCm",
+      "patient_name": "Imran Ali",
+      "sector": "F-10",
+      "symptoms": [
+        "Skin rash"
+      ],
+      "description": "Itchy rash on arms",
+      "reported_date": "2026-08-06T18:35:24.043Z",
+      "status": "new",
+      "disease": null,
+      "advice": null,
+      "ai_questions": null,
+      "ai_answers": null,
+      "created_at": "2026-08-06T18:35:24.043Z",
+      "updated_at": "2026-08-06T18:35:24.043Z"
+    },
+    {
+      "description_en": "Mild headache",
+      "language": "en",
+      "id": "IgHBzws9IYMABH4Xp1hWP",
+      "patient_id": "TOzUec2WXIliYB2J-op6H",
+      "patient_name": "Sana Malik",
+      "sector": "I-8",
+      "symptoms": [
+        "Headache"
+      ],
+      "description": "Mild headache",
+      "reported_date": "2026-08-06T14:35:24.043Z",
+      "status": "new",
+      "disease": null,
+      "advice": null,
+      "ai_questions": null,
+      "ai_answers": null,
+      "created_at": "2026-08-06T14:35:24.043Z",
+      "updated_at": "2026-08-06T14:35:24.043Z"
+    },
+    {
+      "description_en": "Cough with mild fever",
+      "language": "en",
+      "id": "W7asgmn2hMDWeNfwxM0k8",
+      "patient_id": "Ki6yw5NnJ5gRqaLpmQUoS",
+      "patient_name": "Bilal Ahmed",
+      "sector": "DHA Phase 2",
+      "symptoms": [
+        "Cough",
+        "Fever"
+      ],
+      "description": "Cough with mild fever",
+      "reported_date": "2026-08-06T03:35:24.043Z",
+      "status": "new",
+      "disease": null,
+      "advice": null,
+      "ai_questions": null,
+      "ai_answers": null,
+      "created_at": "2026-08-06T03:35:24.043Z",
+      "updated_at": "2026-08-06T03:35:24.043Z"
+    },
+    {
+      "description_en": "Loose motions, resolved",
+      "language": "en",
+      "id": "3RDQDjf2US9tZZp_uPo1o",
+      "patient_id": "YC-scZD0Yfxu9iMC9Lesa",
+      "patient_name": "Rukhsana Bibi",
+      "sector": "Bani Gala",
+      "symptoms": [
+        "Diarrhea"
+      ],
+      "description": "Loose motions, resolved",
+      "reported_date": "2026-08-05T00:35:24.043Z",
+      "status": "diagnosed",
+      "disease": "Gastroenteritis",
+      "advice": "ORS, hydration, follow up if fever develops",
+      "ai_questions": null,
+      "ai_answers": null,
+      "created_at": "2026-08-05T00:35:24.043Z",
+      "updated_at": "2026-08-05T00:35:24.043Z"
+    },
+    {
+      "description_en": "Seasonal flu symptoms",
+      "language": "en",
+      "id": "PfxJdItREDg14iRMwF3BP",
+      "patient_id": "oRJPGEVUyw_iK59uDrDCm",
+      "patient_name": "Imran Ali",
+      "sector": "G-11",
+      "symptoms": [
+        "Fever",
+        "Cough"
+      ],
+      "description": "Seasonal flu symptoms",
+      "reported_date": "2026-08-05T10:35:24.043Z",
+      "status": "diagnosed",
+      "disease": "Influenza",
+      "advice": "Rest, fluids, paracetamol for fever",
+      "ai_questions": null,
+      "ai_answers": null,
+      "created_at": "2026-08-05T10:35:24.043Z",
+      "updated_at": "2026-08-05T10:35:24.043Z"
+    }
+  ],
+  "escalations": []
+}

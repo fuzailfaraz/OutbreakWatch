@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Login - PakSurveillance AI</title>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@700&amp;family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "surface": "#f7faf5",
+                      "primary-container": "#1b3a2e",
+                      "tertiary": "#201f18",
+                      "surface-container-highest": "#e0e3df",
+                      "primary-fixed-dim": "#accebd",
+                      "secondary-fixed-dim": "#ecc246",
+                      "surface-bright": "#f7faf5",
+                      "on-error": "#ffffff",
+                      "on-tertiary-fixed-variant": "#49473e",
+                      "surface-container": "#ecefea",
+                      "on-primary-container": "#83a494",
+                      "error": "#ba1a1a",
+                      "on-secondary-fixed": "#241a00",
+                      "on-tertiary": "#ffffff",
+                      "on-secondary-fixed-variant": "#584400",
+                      "surface-variant": "#e0e3df",
+                      "primary": "#032419",
+                      "secondary": "#755b00",
+                      "on-tertiary-container": "#a09c92",
+                      "surface-tint": "#456557",
+                      "surface-container-high": "#e6e9e4",
+                      "inverse-primary": "#accebd",
+                      "outline-variant": "#c1c8c3",
+                      "error-container": "#ffdad6",
+                      "on-secondary-container": "#735a00",
+                      "on-primary-fixed-variant": "#2e4d40",
+                      "secondary-fixed": "#ffe08e",
+                      "on-surface-variant": "#414844",
+                      "surface-container-low": "#f1f4f0",
+                      "outline": "#727974",
+                      "on-background": "#191c1a",
+                      "tertiary-fixed": "#e7e2d6",
+                      "on-surface": "#191c1a",
+                      "inverse-on-surface": "#eff2ed",
+                      "tertiary-container": "#36342c",
+                      "surface-container-lowest": "#ffffff",
+                      "secondary-container": "#fed255",
+                      "primary-fixed": "#c7ead9",
+                      "on-primary": "#ffffff",
+                      "background": "#f7faf5",
+                      "on-primary-fixed": "#012116",
+                      "on-tertiary-fixed": "#1d1c14",
+                      "inverse-surface": "#2d312e",
+                      "surface-dim": "#d8dbd6",
+                      "on-secondary": "#ffffff",
+                      "on-error-container": "#93000a",
+                      "tertiary-fixed-dim": "#cbc6bb"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "stack-sm": "8px",
+                      "stack-lg": "24px",
+                      "stack-md": "16px",
+                      "gutter-card": "16px",
+                      "margin-mobile": "20px",
+                      "base_unit": "4px"
+              },
+              "fontFamily": {
+                      "body-sm": [
+                              "Inter"
+                      ],
+                      "headline-md": [
+                              "Inter"
+                      ],
+                      "display-urdu": [
+                              "Be Vietnam Pro"
+                      ],
+                      "headline-lg-mobile": [
+                              "Inter"
+                      ],
+                      "body-lg": [
+                              "Inter"
+                      ],
+                      "label-caps": [
+                              "Inter"
+                      ],
+                      "headline-lg": [
+                              "Inter"
+                      ]
+              },
+              "fontSize": {
+                      "body-sm": [
+                              "14px",
+                              {
+                                      "lineHeight": "20px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "headline-md": [
+                              "20px",
+                              {
+                                      "lineHeight": "28px",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "display-urdu": [
+                              "32px",
+                              {
+                                      "lineHeight": "1.2",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "headline-lg-mobile": [
+                              "22px",
+                              {
+                                      "lineHeight": "28px",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "body-lg": [
+                              "16px",
+                              {
+                                      "lineHeight": "24px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "label-caps": [
+                              "12px",
+                              {
+                                      "lineHeight": "16px",
+                                      "letterSpacing": "0.05em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "headline-lg": [
+                              "24px",
+                              {
+                                      "lineHeight": "32px",
+                                      "fontWeight": "700"
+                              }
+                      ]
+              }
+      },
+          },
+        }
+      </script>
+<style>
+        .glass-panel {
+            background: rgba(247, 244, 236, 0.85);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(27, 58, 46, 0.1);
+        }
+        
+        .watermark {
+            position: absolute;
+            top: -20px;
+            right: -20px;
+            font-size: 180px;
+            color: rgba(27, 58, 46, 0.03);
+            pointer-events: none;
+            user-select: none;
+            z-index: 0;
+            transform: rotate(15deg);
+        }
+
+        /* Custom styling for off-white background matching prompt request */
+        body {
+            background-color: #EDE8DC; 
+        }
+        
+        .input-card {
+            background-color: #F7F4EC;
+            border: 1px solid rgba(27, 58, 46, 0.1);
+        }
+        
+        .input-card:focus-within {
+            border: 2px solid #1B3A2E;
+            outline: none;
+        }
+
+        .input-card input {
+            background: transparent;
+            border: none;
+        }
+        .input-card input:focus {
+            outline: none;
+            box-shadow: none;
+        }
+        
+        .btn-primary {
+            background-color: #1B3A2E;
+            color: #F7F4EC;
+        }
+    </style>
+</head>
+<body class="min-h-screen flex items-center justify-center relative overflow-hidden font-body-lg text-on-surface">
+<!-- Subtle Crescent and Star Watermark -->
+<span class="material-symbols-outlined watermark">replace_video</span>
+<main class="w-full max-w-md px-margin-mobile relative z-10">
+<!-- Header -->
+<div class="text-center mb-stack-lg">
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-primary-container mb-stack-sm">
+                PakSurveillance AI
+            </h1>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                National Epidemic Monitoring System
+            </p>
+</div>
+<!-- Role Toggle -->
+<div class="flex bg-surface-container-high p-1 rounded-full mb-stack-lg shadow-sm border border-primary-container/5 relative z-10">
+<button class="flex-1 py-3 text-center rounded-full bg-primary-container text-surface shadow-md font-label-caps text-label-caps transition-all duration-200">
+                Patient
+            </button>
+<button class="flex-1 py-3 text-center rounded-full text-primary-container font-label-caps text-label-caps hover:bg-primary-container/5 transition-all duration-200">
+                Doctor
+            </button>
+</div>
+<!-- Login Form Container -->
+<div class="glass-panel p-6 md:p-8 rounded-xl shadow-[0_6px_12px_rgba(0,0,0,0.08)] relative z-10">
+<form onsubmit="event.preventDefault(); window.location.href='#';">
+<div class="space-y-stack-md">
+<!-- Email / Phone Input -->
+<div>
+<label class="block font-label-caps text-label-caps text-on-surface-variant mb-stack-sm ml-1" for="identifier">
+                            Email or Phone Number
+                        </label>
+<div class="input-card rounded-lg flex items-center px-4 py-3 transition-colors duration-200">
+<span class="material-symbols-outlined text-primary-container/40 mr-3">person</span>
+<input class="w-full font-body-lg text-body-lg text-on-surface placeholder-primary-container/40" id="identifier" placeholder="Enter your details" required="" type="text"/>
+</div>
+</div>
+<!-- Password Input -->
+<div>
+<label class="block font-label-caps text-label-caps text-on-surface-variant mb-stack-sm ml-1" for="password">
+                            Password
+                        </label>
+<div class="input-card rounded-lg flex items-center px-4 py-3 transition-colors duration-200">
+<span class="material-symbols-outlined text-primary-container/40 mr-3">lock</span>
+<input class="w-full font-body-lg text-body-lg text-on-surface placeholder-primary-container/40" id="password" placeholder="••••••••" required="" type="password"/>
+<button class="material-symbols-outlined text-primary-container/40 hover:text-primary-container focus:outline-none" type="button">
+                                visibility_off
+                            </button>
+</div>
+</div>
+<div class="flex justify-end pt-2">
+<a class="font-body-sm text-body-sm text-primary-container hover:underline" href="#">
+                            Forgot password?
+                        </a>
+</div>
+</div>
+<!-- Action Button -->
+<button class="w-full btn-primary mt-stack-lg py-4 rounded-lg font-label-caps text-label-caps shadow-md hover:bg-primary transition-colors duration-200 flex items-center justify-center" type="submit">
+<span>Log In</span>
+<span class="material-symbols-outlined ml-2 text-[18px]">login</span>
+</button>
+</form>
+<div class="mt-stack-lg text-center border-t border-primary-container/10 pt-stack-md">
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                    Don't have an account? 
+                    <a class="font-label-caps text-label-caps text-primary-container hover:underline ml-1" href="#">
+                        Create Account
+                    </a>
+</p>
+</div>
+</div>
+<!-- Footer Info -->
+<div class="mt-stack-lg text-center opacity-60">
+<p class="font-label-caps text-label-caps text-on-surface-variant">
+                 Official Government Utility
+             </p>
+</div>
+</main>
+<!-- Navigation shell is suppressed due to Login/Transactional intent context as per guidelines -->
+</body></html>

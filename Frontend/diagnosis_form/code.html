@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Finalize Diagnosis - Outbreak Watch</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;family=Be+Vietnam+Pro:wght@700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-primary-fixed": "#012116",
+                        "tertiary-fixed-dim": "#cbc6bb",
+                        "on-secondary": "#ffffff",
+                        "surface-variant": "#e0e3df",
+                        "surface-container-high": "#e6e9e4",
+                        "inverse-surface": "#2d312e",
+                        "background": "#f7faf5",
+                        "secondary-fixed-dim": "#ecc246",
+                        "surface-dim": "#d8dbd6",
+                        "tertiary-container": "#36342c",
+                        "outline-variant": "#c1c8c3",
+                        "surface-container-lowest": "#ffffff",
+                        "secondary": "#755b00",
+                        "on-tertiary-fixed": "#1d1c14",
+                        "on-secondary-fixed": "#241a00",
+                        "on-tertiary-fixed-variant": "#49473e",
+                        "on-secondary-fixed-variant": "#584400",
+                        "surface-bright": "#f7faf5",
+                        "on-primary-fixed-variant": "#2e4d40",
+                        "secondary-container": "#fed255",
+                        "on-surface-variant": "#414844",
+                        "tertiary": "#201f18",
+                        "on-surface": "#191c1a",
+                        "error-container": "#ffdad6",
+                        "on-background": "#191c1a",
+                        "outline": "#727974",
+                        "on-error": "#ffffff",
+                        "primary-fixed-dim": "#accebd",
+                        "on-primary": "#ffffff",
+                        "secondary-fixed": "#ffe08e",
+                        "on-tertiary": "#ffffff",
+                        "surface-tint": "#456557",
+                        "surface-container-low": "#f1f4f0",
+                        "on-primary-container": "#83a494",
+                        "surface-container": "#ecefea",
+                        "on-tertiary-container": "#a09c92",
+                        "surface": "#f7faf5",
+                        "inverse-on-surface": "#eff2ed",
+                        "primary": "#032419",
+                        "tertiary-fixed": "#e7e2d6",
+                        "primary-container": "#1b3a2e",
+                        "error": "#ba1a1a",
+                        "on-secondary-container": "#735a00",
+                        "primary-fixed": "#c7ead9",
+                        "inverse-primary": "#accebd",
+                        "on-error-container": "#93000a",
+                        "surface-container-highest": "#e0e3df"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "base_unit": "4px",
+                        "stack-sm": "8px",
+                        "stack-lg": "24px",
+                        "margin-mobile": "20px",
+                        "gutter-card": "16px",
+                        "stack-md": "16px"
+                    },
+                    "fontFamily": {
+                        "body-sm": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "display-urdu": ["Be Vietnam Pro"],
+                        "headline-md": ["Inter"],
+                        "headline-lg": ["Inter"],
+                        "headline-lg-mobile": ["Inter"],
+                        "label-caps": ["Inter"]
+                    },
+                    "fontSize": {
+                        "body-sm": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+                        "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "display-urdu": ["32px", { "lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "headline-md": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+                        "headline-lg": ["24px", { "lineHeight": "32px", "fontWeight": "700" }],
+                        "headline-lg-mobile": ["22px", { "lineHeight": "28px", "fontWeight": "700" }],
+                        "label-caps": ["12px", { "lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600" }]
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-surface text-on-surface font-body-lg min-h-screen pb-20 md:pb-0">
+<!-- Top App Bar -->
+<header class="bg-surface dark:bg-surface-container-highest docked full-width top-0 bg-surface-bright dark:bg-surface-container border-b border-primary-container/10 shadow-sm flex justify-between items-center px-margin-mobile h-14 w-full sticky z-40">
+<div class="flex items-center gap-4">
+<button class="text-on-surface-variant hover:bg-primary-container/5 rounded-full p-2 transition-colors">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<h1 class="text-primary-container dark:text-primary-fixed-dim Headlines: font-headline-lg-mobile text-headline-lg-mobile font-bold">PakSurveillance AI</h1>
+</div>
+<div class="flex items-center gap-2">
+<button class="text-on-surface-variant hover:bg-primary-container/5 rounded-full p-2 transition-colors">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+</button>
+</div>
+</header>
+<main class="px-margin-mobile py-6 max-w-2xl mx-auto space-y-stack-lg">
+<div class="mb-8">
+<h2 class="font-headline-lg text-headline-lg text-primary-container mb-2">Finalize Diagnosis</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Review case details and submit final clinical assessment.</p>
+</div>
+<!-- Form Canvas -->
+<div class="bg-[#F7F4EC] rounded-xl shadow-[0_2px_4px_rgba(0,0,0,0.05)] border border-[#1B3A2E]/10 p-gutter-card space-y-stack-lg backdrop-blur-sm relative overflow-hidden">
+<!-- Disease Selection -->
+<div class="space-y-stack-sm relative z-10">
+<label class="font-label-caps text-label-caps text-primary-container block" for="disease-search">Select Disease</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-on-surface-variant" style="font-variation-settings: 'FILL' 0;">search</span>
+<input class="w-full bg-[#F7F4EC] border border-[#1B3A2E]/20 rounded-lg pl-10 pr-4 py-3 font-body-lg focus:border-[#1B3A2E] focus:ring-1 focus:ring-[#1B3A2E] outline-none transition-all placeholder:text-[#1B3A2E]/40" id="disease-search" placeholder="Search ICD-10 codes or disease name..." type="text"/>
+</div>
+</div>
+<!-- Risk Level Selection -->
+<div class="space-y-stack-sm relative z-10">
+<label class="font-label-caps text-label-caps text-primary-container block">Assessed Risk Level</label>
+<div class="flex gap-2 flex-wrap">
+<button class="flex-1 py-2 px-4 rounded-full border border-transparent bg-[#4C8C6B]/10 text-[#4C8C6B] font-label-caps text-label-caps hover:bg-[#4C8C6B]/20 focus:ring-2 focus:ring-[#4C8C6B] focus:bg-[#4C8C6B] focus:text-white transition-all flex items-center justify-center gap-1 group" type="button">
+<span class="material-symbols-outlined text-[18px] group-focus:text-white">health_and_safety</span>
+                        Low
+                    </button>
+<button class="flex-1 py-2 px-4 rounded-full border border-transparent bg-[#D99B33]/10 text-[#D99B33] font-label-caps text-label-caps hover:bg-[#D99B33]/20 focus:ring-2 focus:ring-[#D99B33] focus:bg-[#D99B33] focus:text-white transition-all flex items-center justify-center gap-1 group" type="button">
+<span class="material-symbols-outlined text-[18px] group-focus:text-white">warning</span>
+                        Medium
+                    </button>
+<button class="flex-1 py-2 px-4 rounded-full border border-transparent bg-[#A0392E]/10 text-[#A0392E] font-label-caps text-label-caps hover:bg-[#A0392E]/20 focus:ring-2 focus:ring-[#A0392E] focus:bg-[#A0392E] focus:text-white transition-all flex items-center justify-center gap-1 group" type="button">
+<span class="material-symbols-outlined text-[18px] group-focus:text-white">emergency</span>
+                        High
+                    </button>
+</div>
+</div>
+<!-- Advice Textarea -->
+<div class="space-y-stack-sm relative z-10">
+<label class="font-label-caps text-label-caps text-primary-container block" for="patient-advice">Advice for Patient</label>
+<textarea class="w-full bg-[#F7F4EC] border border-[#1B3A2E]/20 rounded-lg p-3 font-body-lg focus:border-[#1B3A2E] focus:ring-1 focus:ring-[#1B3A2E] outline-none transition-all placeholder:text-[#1B3A2E]/40 resize-none" id="patient-advice" placeholder="Enter clinical notes, quarantine instructions, or prescribed medications..." rows="4"></textarea>
+</div>
+</div>
+<!-- Action Button -->
+<div class="pt-4">
+<button class="w-full bg-[#1B3A2E] text-[#F7F4EC] font-headline-md text-headline-md py-4 rounded-lg shadow-md hover:bg-[#1B3A2E]/90 focus:ring-4 focus:ring-[#1B3A2E]/30 transition-all flex items-center justify-center gap-2" type="submit">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+                Confirm Diagnosis
+            </button>
+</div>
+</main>
+<!-- Navigation Drawer (Hidden on mobile by default, semantic placeholder) -->
+<nav class="hidden md:flex bg-surface-bright dark:bg-surface-dim h-full w-80 rounded-r-xl bg-surface-bright dark:bg-surface-container-high shadow-2xl fixed inset-y-0 left-0 z-[60] flex-col py-6 transform -translate-x-full transition-transform">
+<div class="px-6 mb-8 flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-primary-container/10 flex items-center justify-center text-primary-container font-headline-md">
+                DA
+             </div>
+<div>
+<h3 class="font-headline-md text-primary-container">Dr. Ahmad</h3>
+<p class="font-body-sm text-on-surface-variant">Medical Officer - Islamabad</p>
+</div>
+</div>
+<ul class="space-y-2 flex-1 overflow-y-auto">
+<li><a class="flex items-center gap-4 px-6 py-3 text-on-surface-variant hover:bg-primary-container/10 transition-colors" href="#"><span class="material-symbols-outlined">location_city</span><span class="font-label-caps text-label-caps">Sector Health Reports</span></a></li>
+<li><a class="flex items-center gap-4 px-6 py-3 text-on-surface-variant hover:bg-primary-container/10 transition-colors" href="#"><span class="material-symbols-outlined">insights</span><span class="font-label-caps text-label-caps">AI Trend Analysis</span></a></li>
+<li><a class="flex items-center gap-4 px-6 py-3 text-on-surface-variant hover:bg-primary-container/10 transition-colors" href="#"><span class="material-symbols-outlined">emergency_home</span><span class="font-label-caps text-label-caps">Emergency Protocols</span></a></li>
+<li><a class="flex items-center gap-4 px-6 py-3 text-on-surface-variant hover:bg-primary-container/10 transition-colors" href="#"><span class="material-symbols-outlined">settings</span><span class="font-label-caps text-label-caps">Settings</span></a></li>
+</ul>
+</nav>
+<!-- Bottom Nav Bar (Suppressed on this transactional screen as per Semantic Shell Mandate) -->
+<!-- Nav omitted due to intent being transactional/task-focused -->
+</body></html>

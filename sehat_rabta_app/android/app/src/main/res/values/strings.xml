@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Sehat Rabta</string>
+    <string name="title_activity_main">Sehat Rabta</string>
+    <string name="package_name">pk.sehatrabta.app</string>
+    <string name="custom_url_scheme">pk.sehatrabta.app</string>
+</resources>

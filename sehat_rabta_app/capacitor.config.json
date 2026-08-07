@@ -1,0 +1,8 @@
+{
+  "appId": "pk.sehatrabta.app",
+  "appName": "Sehat Rabta",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  }
+}

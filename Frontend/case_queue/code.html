@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Doctor Dashboard - Outbreak Watch</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;family=Be+Vietnam+Pro:wght@700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-primary-fixed": "#012116",
+                      "tertiary-fixed-dim": "#cbc6bb",
+                      "on-secondary": "#ffffff",
+                      "surface-variant": "#e0e3df",
+                      "surface-container-high": "#e6e9e4",
+                      "inverse-surface": "#2d312e",
+                      "background": "#f7faf5",
+                      "secondary-fixed-dim": "#ecc246",
+                      "surface-dim": "#d8dbd6",
+                      "tertiary-container": "#36342c",
+                      "outline-variant": "#c1c8c3",
+                      "surface-container-lowest": "#ffffff",
+                      "secondary": "#755b00",
+                      "on-tertiary-fixed": "#1d1c14",
+                      "on-secondary-fixed": "#241a00",
+                      "on-tertiary-fixed-variant": "#49473e",
+                      "on-secondary-fixed-variant": "#584400",
+                      "surface-bright": "#f7faf5",
+                      "on-primary-fixed-variant": "#2e4d40",
+                      "secondary-container": "#fed255",
+                      "on-surface-variant": "#414844",
+                      "tertiary": "#201f18",
+                      "on-surface": "#191c1a",
+                      "error-container": "#ffdad6",
+                      "on-background": "#191c1a",
+                      "outline": "#727974",
+                      "on-error": "#ffffff",
+                      "primary-fixed-dim": "#accebd",
+                      "on-primary": "#ffffff",
+                      "secondary-fixed": "#ffe08e",
+                      "on-tertiary": "#ffffff",
+                      "surface-tint": "#456557",
+                      "surface-container-low": "#f1f4f0",
+                      "on-primary-container": "#83a494",
+                      "surface-container": "#ecefea",
+                      "on-tertiary-container": "#a09c92",
+                      "surface": "#f7faf5",
+                      "inverse-on-surface": "#eff2ed",
+                      "primary": "#032419",
+                      "tertiary-fixed": "#e7e2d6",
+                      "primary-container": "#1b3a2e",
+                      "error": "#ba1a1a",
+                      "on-secondary-container": "#735a00",
+                      "primary-fixed": "#c7ead9",
+                      "inverse-primary": "#accebd",
+                      "on-error-container": "#93000a",
+                      "surface-container-highest": "#e0e3df"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "base_unit": "4px",
+                      "stack-sm": "8px",
+                      "stack-lg": "24px",
+                      "margin-mobile": "20px",
+                      "gutter-card": "16px",
+                      "stack-md": "16px"
+              },
+              "fontFamily": {
+                      "body-sm": [
+                              "Inter"
+                      ],
+                      "body-lg": [
+                              "Inter"
+                      ],
+                      "display-urdu": [
+                              "Be Vietnam Pro"
+                      ],
+                      "headline-md": [
+                              "Inter"
+                      ],
+                      "headline-lg": [
+                              "Inter"
+                      ],
+                      "headline-lg-mobile": [
+                              "Inter"
+                      ],
+                      "label-caps": [
+                              "Inter"
+                      ]
+              },
+              "fontSize": {
+                      "body-sm": [
+                              "14px",
+                              {
+                                      "lineHeight": "20px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "body-lg": [
+                              "16px",
+                              {
+                                      "lineHeight": "24px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "display-urdu": [
+                              "32px",
+                              {
+                                      "lineHeight": "1.2",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "headline-md": [
+                              "20px",
+                              {
+                                      "lineHeight": "28px",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "headline-lg": [
+                              "24px",
+                              {
+                                      "lineHeight": "32px",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "headline-lg-mobile": [
+                              "22px",
+                              {
+                                      "lineHeight": "28px",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "label-caps": [
+                              "12px",
+                              {
+                                      "lineHeight": "16px",
+                                      "letterSpacing": "0.05em",
+                                      "fontWeight": "600"
+                              }
+                      ]
+              }
+      },
+          },
+        }
+    </script>
+<style>
+        body {
+            background-color: #EDE8DC; /* Cream background */
+        }
+        .card-shadow {
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+        }
+    </style>
+</head>
+<body class="font-body-sm text-on-surface pb-[70px]">
+<!-- TopAppBar -->
+<header class="bg-surface dark:bg-surface-container-highest docked full-width top-0 bg-surface-bright dark:bg-surface-container shadow-sm flex justify-between items-center px-margin-mobile h-14 w-full z-40 fixed">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-full bg-primary-container flex items-center justify-center text-on-primary font-bold overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="A small circular profile picture of a doctor in a white coat, brightly lit against a neutral background. The aesthetic is clean, professional, and modern, fitting a secure medical dashboard. The colors are natural and high-contrast." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD4QPnOrRUbbAGZj_9zBufBXB9RSAr3w1aJ9SPiiMAYCso8tetzLubaKAfMH-euf76inS5Tl3mfXJgMzHUH7HLTK3SmRiX7XO7lpKIWXtdO9l3WGe8Yu0D5yptbPMEmAy_2l3QrB5Zuy02ihnIfC7Y96N1njQ4mjk2bqzNqGBJRlNRBqdEGforw_YT2MBP-F_4hSSHmQeOxpnoyK1C7_Y-flZbEBNiog1ulqoD5FOHUWncnBnGaBIMD"/>
+</div>
+<h1 class="text-headline-md font-headline-md font-bold text-primary-container dark:text-primary-fixed-dim">PakSurveillance AI</h1>
+</div>
+<button class="relative hover:bg-primary-container/5 transition-colors p-2 rounded-full">
+<span class="material-symbols-outlined text-primary-container dark:text-primary-fixed-dim">notifications</span>
+<span class="absolute top-1 right-1 w-2.5 h-2.5 bg-error rounded-full border-2 border-surface"></span>
+</button>
+</header>
+<!-- Main Content Canvas -->
+<main class="pt-[72px] px-margin-mobile flex flex-col gap-stack-lg max-w-4xl mx-auto">
+<!-- Summary Stat Cards (Bento style grid) -->
+<section class="grid grid-cols-3 gap-3 mt-4">
+<!-- Card 1 -->
+<div class="bg-[#F7F4EC] rounded-xl p-3 flex flex-col items-start gap-1 card-shadow border border-primary-container/10 border-l-4 border-l-secondary-fixed-dim">
+<div class="flex items-center gap-1.5 text-primary-container mb-1">
+<span class="material-symbols-outlined text-lg" style="font-variation-settings: 'FILL' 1;">description</span>
+<span class="font-label-caps text-label-caps opacity-80">New Reports</span>
+</div>
+<div class="font-headline-lg-mobile text-headline-lg-mobile text-primary-container">42</div>
+</div>
+<!-- Card 2 -->
+<div class="bg-[#F7F4EC] rounded-xl p-3 flex flex-col items-start gap-1 card-shadow border border-primary-container/10 border-l-4 border-l-[#A0392E]">
+<div class="flex items-center gap-1.5 text-primary-container mb-1">
+<span class="material-symbols-outlined text-lg" style="font-variation-settings: 'FILL' 1;">hub</span>
+<span class="font-label-caps text-label-caps opacity-80">Active Clusters</span>
+</div>
+<div class="font-headline-lg-mobile text-headline-lg-mobile text-primary-container">3</div>
+</div>
+<!-- Card 3 -->
+<div class="bg-[#F7F4EC] rounded-xl p-3 flex flex-col items-start gap-1 card-shadow border border-primary-container/10 border-l-4 border-l-primary-container">
+<div class="flex items-center gap-1.5 text-primary-container mb-1">
+<span class="material-symbols-outlined text-lg" style="font-variation-settings: 'FILL' 1;">send</span>
+<span class="font-label-caps text-label-caps opacity-80">Alerts Sent</span>
+</div>
+<div class="font-headline-lg-mobile text-headline-lg-mobile text-primary-container">18</div>
+</div>
+</section>
+<!-- Scrollable Case List -->
+<section class="flex flex-col gap-stack-md">
+<h2 class="font-headline-md text-headline-md text-primary-container">Recent Cases</h2>
+<div class="flex flex-col gap-3">
+<!-- Case Item 1 -->
+<div class="bg-[#F7F4EC] rounded-xl p-4 flex items-center justify-between card-shadow border border-primary-container/10">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-primary-container/10 text-primary-container flex items-center justify-center font-bold">AK</div>
+<div class="flex flex-col">
+<span class="font-body-sm font-semibold text-primary-container">Fever, Cough, Fatigue</span>
+<span class="font-label-caps text-label-caps text-outline">Sector G-11 • 12m ago</span>
+</div>
+</div>
+<div class="bg-[#4C8C6B] text-white px-3 py-1 rounded-full font-label-caps text-label-caps">New</div>
+</div>
+<!-- Case Item 2 -->
+<div class="bg-[#F7F4EC] rounded-xl p-4 flex items-center justify-between card-shadow border border-primary-container/10">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-primary-container/10 text-primary-container flex items-center justify-center font-bold">SM</div>
+<div class="flex flex-col">
+<span class="font-body-sm font-semibold text-primary-container">High Fever, Rash</span>
+<span class="font-label-caps text-label-caps text-outline">Sector F-8 • 45m ago</span>
+</div>
+</div>
+<div class="bg-[#D99B33] text-white px-3 py-1 rounded-full font-label-caps text-label-caps">In Review</div>
+</div>
+<!-- Case Item 3 -->
+<div class="bg-[#F7F4EC] rounded-xl p-4 flex items-center justify-between card-shadow border border-primary-container/10">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-primary-container/10 text-primary-container flex items-center justify-center font-bold">RZ</div>
+<div class="flex flex-col">
+<span class="font-body-sm font-semibold text-primary-container">Severe Headache, Nausea</span>
+<span class="font-label-caps text-label-caps text-outline">Sector H-12 • 2h ago</span>
+</div>
+</div>
+<div class="bg-[#1B3A2E] text-white px-3 py-1 rounded-full font-label-caps text-label-caps opacity-70">Diagnosed</div>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="bg-primary-container dark:bg-surface-container-lowest fixed bottom-0 w-full z-50 h-14 bg-primary-container dark:bg-surface-container-highest shadow-[0_-2px_12px_rgba(0,0,0,0.08)] fixed bottom-0 left-0 w-full flex justify-around items-center px-4 pb-safe md:hidden">
+<button class="flex flex-col items-center justify-center text-secondary-fixed-dim dark:text-secondary font-bold scale-110 hover:bg-white/5 Active: scale-90 duration-200">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">home</span>
+<span class="font-label-caps text-label-caps mt-1">Home</span>
+</button>
+<button class="flex flex-col items-center justify-center text-on-primary-container/60 dark:text-on-surface-variant/60 hover:bg-white/5">
+<span class="material-symbols-outlined">query_stats</span>
+<span class="font-label-caps text-label-caps mt-1">Monitor</span>
+</button>
+<button class="flex flex-col items-center justify-center text-on-primary-container/60 dark:text-on-surface-variant/60 hover:bg-white/5">
+<span class="material-symbols-outlined">history_edu</span>
+<span class="font-label-caps text-label-caps mt-1">Logs</span>
+</button>
+<button class="flex flex-col items-center justify-center text-on-primary-container/60 dark:text-on-surface-variant/60 hover:bg-white/5">
+<span class="material-symbols-outlined">person</span>
+<span class="font-label-caps text-label-caps mt-1">Profile</span>
+</button>
+</nav>
+</body></html>
